@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/amanullah1739/LeetCode-/tree/master/0389-find-the-difference) |
 | [1021-remove-outermost-parentheses](https://github.com/amanullah1739/LeetCode-/tree/master/1021-remove-outermost-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/amanullah1739/LeetCode-/tree/master/1768-merge-strings-alternately) |
+| [1816-truncate-sentence](https://github.com/amanullah1739/LeetCode-/tree/master/1816-truncate-sentence) |
 | [2000-reverse-prefix-of-word](https://github.com/amanullah1739/LeetCode-/tree/master/2000-reverse-prefix-of-word) |
 ## Array
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/amanullah1739/LeetCode-/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0704-binary-search](https://github.com/amanullah1739/LeetCode-/tree/master/0704-binary-search) |
 | [1512-number-of-good-pairs](https://github.com/amanullah1739/LeetCode-/tree/master/1512-number-of-good-pairs) |
+| [1816-truncate-sentence](https://github.com/amanullah1739/LeetCode-/tree/master/1816-truncate-sentence) |
 | [1920-build-array-from-permutation](https://github.com/amanullah1739/LeetCode-/tree/master/1920-build-array-from-permutation) |
 | [2574-left-and-right-sum-differences](https://github.com/amanullah1739/LeetCode-/tree/master/2574-left-and-right-sum-differences) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/amanullah1739/LeetCode-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
